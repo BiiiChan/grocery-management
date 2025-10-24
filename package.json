@@ -1,0 +1,18 @@
+{
+  "name": "grocery-management-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm:dev -w client\" \"npm:dev -w server\"",
+    "install:all": "npm install -w client -w server",
+    "build": "npm run build -w client",
+    "preview": "npm run preview -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
